@@ -3,7 +3,7 @@
 ### Temp spot for sites that can provide overall usefulness too
 
 ### Github  
-*URL Shortener*
+*[URL Shortener](https://git.io/)*  
 https://git.io/  
 
 
@@ -11,4 +11,3 @@ https://git.io/
 
 
 
-[URL Shorten](https://git.io/)
