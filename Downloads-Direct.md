@@ -34,11 +34,35 @@
 [260-runCmd.zip](http://www.pspad.com/files/pspad/rozsireni/260-runCmd.zip)  
 [{Website PSPad-Extensions} ](http://www.pspad.com/en/pspad-extensions.php)  
 
+## Indexers
+### Setups {Indexers}
+[Everything-1.4.1.969.x64-Setup.exe](https://www.voidtools.com/Everything-1.4.1.969.x64-Setup.exe)  
+[Everything-1.4.1.969.x64.msi](https://www.voidtools.com/Everything-1.4.1.969.x64.msi)  
+[](https://www.voidtools.com/Everything-1.4.1.969.x64.en-US.zip)  
+[](https://www.voidtools.com/Everything-1.4.1.972.ARM64.en-US.zip)  
+[](https://www.voidtools.com/Everything-1.4.1.972.ARM64.en-US.zip)  
+[ES-1.1.0.18.zip](https://www.voidtools.com/ES-1.1.0.18.zip)  
+[]()  
+[]()  
+[]()  
+[]()  
+https://www.voidtools.com/Everything.chm.zip
+https://www.voidtools.com/Everything-SDK.zip
+https://www.voidtools.com/forum/viewtopic.php?f=2&t=5718&start=200
+https://www.voidtools.com/Everything-1.4.1.982.x64.zip
+
+
 ## Git
 ### Setups {Git}
 [Git-2.26.2-64-bit.exe](https://github.com/git-for-windows/git/releases/download/v2.26.2.windows.1/Git-2.26.2-64-bit.exe)  
 ### Portable {Git}
 [PortableGit-2.26.2-64-bit.7z.exe](https://github.com/git-for-windows/git/releases/download/v2.26.2.windows.1/PortableGit-2.26.2-64-bit.7z.exe)   
 
-
+### Lazy
+[]()  
+[]()  
+[]()  
+[]()  
+[]()  
+[]()  
 
