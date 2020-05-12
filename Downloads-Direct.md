@@ -32,27 +32,28 @@
 
 ### Extensions {Editors}
 [260-runCmd.zip](http://www.pspad.com/files/pspad/rozsireni/260-runCmd.zip)  
-[{Website - PSPad-Extensions} ](http://www.pspad.com/en/pspad-extensions.php)  
+[{PSPad Extensions Website}](http://www.pspad.com/en/pspad-extensions.php)  
 
 ## Indexers
 ### Setups {Indexers}
-[Everything-1.4.1.969.x64-Setup.exe](https://www.voidtools.com/Everything-1.4.1.969.x64-Setup.exe)  
 [Everything-1.4.1.969.x64.msi](https://www.voidtools.com/Everything-1.4.1.969.x64.msi)  
+[Everything-1.4.1.969.x64.en-US-Setup.exe](https://www.voidtools.com/Everything-1.4.1.969.x64.en-US-Setup.exe)  
+
 ## Indexers Extras
-### Portable
+### Portable {Indexers}
 [Everything-1.4.1.969.x64.en-US.zip](https://www.voidtools.com/Everything-1.4.1.969.x64.en-US.zip)  
-### Docs
+### Docs {Indexers}
 [Everything.chm.zip](https://www.voidtools.com/Everything.chm.zip)  
-### SDK
+### SDK {Indexers}
 [Everything-SDK.zip](https://www.voidtools.com/Everything-SDK.zip)  
-### CLI
+### CLI {Indexers}
 [ES-1.1.0.18.zip](https://www.voidtools.com/ES-1.1.0.18.zip)  
-### Betas
+### Betas {Indexers}
 [Everything-1.4.1.982.x64.zip](https://www.voidtools.com/Everything-1.4.1.982.x64.zip)  
-[Website - Everything Betas](https://www.voidtools.com/forum/viewtopic.php?f=2&t=5718&start=200)  
+[{Everything Betas Webpage}](https://www.voidtools.com/forum/viewtopic.php?f=2&t=5718&start=200)  
 ### ARM
-[](https://www.voidtools.com/Everything-1.4.1.972.ARM64.en-US.zip)  
-[](https://www.voidtools.com/Everything-1.4.1.972.ARM64.en-US.zip)  
+[Everything-1.4.1.972.ARM64.en-US.zip](https://www.voidtools.com/Everything-1.4.1.972.ARM64.en-US.zip)  
+
 
 
 
