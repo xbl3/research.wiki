@@ -1,7 +1,6 @@
 # Direct Download URLs
   
   
-
 ## Archivers
 ### Setups {Archivers}  
 
@@ -53,6 +52,9 @@
 [{Everything Betas Webpage}](https://www.voidtools.com/forum/viewtopic.php?f=2&t=5718&start=200)  
 ### ARM
 [Everything-1.4.1.972.ARM64.en-US.zip](https://www.voidtools.com/Everything-1.4.1.972.ARM64.en-US.zip)  
+### Supplimental
+[EFUtool Repo](https://github.com/zybexXL/EFUtool)  
+[EFUtool-v1.0.8](https://github.com/zybexXL/EFUtool/releases/download/1.0.8/EFUtool.exe)  
 
 
 
@@ -71,10 +73,13 @@
 ### Portable {Git}
 [PortableGit-2.26.2-64-bit.7z.exe](https://github.com/git-for-windows/git/releases/download/v2.26.2.windows.1/PortableGit-2.26.2-64-bit.7z.exe)   
 
-### Lazy
-[]()  
-[]()  
-[]()  
+## Repos
+### Github
+[rclone](https://github.com/rclone/rclone)  
+[rclone-v1.51.0-windows-amd64.zip](https://github.com/rclone/rclone/releases/download/v1.51.0/rclone-v1.51.0-windows-amd64.zip)
+[betas](https://beta.rclone.org/)  
+[rclone-drive-shortcuts-beta-v1.51.0-259](https://beta.rclone.org/branch/v1.51.0-259-gc2e0b827-fix-4098-drive-shortcuts-beta/)  
+[rclone-beta-latest-windows-amd64.zip](https://beta.rclone.org/rclone-beta-latest-windows-amd64.zip) {311}  
 []()  
 []()  
 []()  
